@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo Designer"
+  short_description: "Professional logo design skill (draft)"
+  default_prompt: "Help me design a professional logo for my business."
