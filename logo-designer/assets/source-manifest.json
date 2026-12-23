@@ -1,0 +1,1142 @@
+{
+  "schema_version": 1,
+  "source": "inspiration-index.md",
+  "note": "All supplied link occurrences as recorded in the previous catalogue. Status reflects this organization step, not new verification. Third-party images/transcripts are not included in the public repository.",
+  "counts": {
+    "url_occurrences": 91,
+    "screenshots": 15,
+    "transcript_occurrences": 16
+  },
+  "links": [
+    {
+      "id": "SRC-001",
+      "url": "https://www.google.com/imgres?q=logo%20moodboard%20examples&imgurl=https%3A%2F%2Fpiktochart.com%2Fwp-content%2Fuploads%2F2022%2F02%2Fexample-of-a-logo-mood-board.jpeg&imgrefurl=https%3A%2F%2Fpiktochart.com%2Fblog%2Fmake-mood-board%2F&docid=3ZeYfxBskhHGlM&tbnid=-C8pmoFALjZ_wM&vet=12ahUKEwitrN_I0-aYAxXCVKQEHaeOADsQnPAOegUIrgEQAA..i&w=564&h=1146&hcb=2&ved=2ahUKEwitrN_I0-aYAxXCVKQEHaeOADsQnPAOegUIrgEQAA",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "01.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-002",
+      "url": "https://www.google.com/imgres?q=logo%20moodboard%20examples&imgurl=https%3A%2F%2Fi.pinimg.com%2F236x%2Fbb%2Fbb%2F13%2Fbbbb13a1727940d5ce3ce088ddcde27a.jpg&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fideas%2Fmood-board-for-logo-design%2F935815467730%2F&docid=x6joQPjs5wAxBM&tbnid=uQPj1aXxUvqs3M&vet=12ahUKEwitrN_I0-aYAxXCVKQEHaeOADsQnPAOegUIjAMQAA..i&w=236&h=419&hcb=2&ved=2ahUKEwitrN_I0-aYAxXCVKQEHaeOADsQnPAOegUIjAMQAA",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "02.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-003",
+      "url": "https://www.behance.net/gallery/259019355/Boba-Boom-Bubble-Tea-Brand-Identity?tracking_source=search_projects|mood+board+and+logo&l=4",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "03.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-004",
+      "url": "https://www.behance.net/gallery/259019355/Boba-Boom-Bubble-Tea-Brand-Identity?tracking_source=search_projects|mood+board+and+logo&l=4",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "04.  (duplicate Boba Boom occurrence retained from supplied research)",
+      "duplicate_of": "SRC-003",
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-005",
+      "url": "https://www.behance.net/gallery/258337779/Ember-Tea-Wellness-Logo-Brand-Identity?tracking_source=search_projects|mood+board+and+logo&l=5",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "05.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-006",
+      "url": "https://www.behance.net/gallery/258852843/BlooD-Dice-Art-Direction-Brand-Identity?tracking_source=search_projects|mood+board+and+logo&l=13",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "06.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-007",
+      "url": "https://www.behance.net/gallery/90148249/Awadh-Hospital-BRANDING-IDENTITY?tracking_source=search_projects|mood+board+and+logo&l=72",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "07.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-008",
+      "url": "https://www.behance.net/gallery/255111335/LOGOFOLIO-VOL01-Logos-Marks?tracking_source=search_projects|mood+board+and+logo&l=94",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "08.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-009",
+      "url": "https://www.behance.net/gallery/258802929/Caja-Los-Andes-Rebranding-Brandbook?tracking_source=search_projects|mood+board+and+logo&l=95",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Long moodboard and identity examples",
+      "source_label": "09.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-010",
+      "url": "https://dribbble.com/shots/26585034-DAWB-BULL-Logo-Branding-Moodboard-Design",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "10.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-011",
+      "url": "https://dribbble.com/shots/25257963-logo-moodboard-MEPS",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "11.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-012",
+      "url": "https://dribbble.com/shots/26898787-SenStream-Logo-Moodboard",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "12.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-013",
+      "url": "https://dribbble.com/shots/27324268-Quanty-Logo-branding-Moodboard",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "13.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-014",
+      "url": "https://www.pinterest.com/pin/348606827429155340/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "14.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-015",
+      "url": "https://www.pinterest.com/pin/888686938993512046/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "15.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-016",
+      "url": "https://www.pinterest.com/pin/8655424283002223/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "16.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-017",
+      "url": "https://www.pinterest.com/pin/555420566568528820/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "17.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-018",
+      "url": "https://www.pinterest.com/pin/844493676461463/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "18.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-019",
+      "url": "https://www.pinterest.com/pin/1829656094806323/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "19.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-020",
+      "url": "https://www.pinterest.com/pin/325736985573278437/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "20.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-021",
+      "url": "https://www.pinterest.com/pin/965881451349935064/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "21.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-022",
+      "url": "https://www.pinterest.com/pin/277956608249040232/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "22.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-023",
+      "url": "https://www.pinterest.com/pin/587438345191588429/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "23.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-024",
+      "url": "https://www.pinterest.com/pin/871024384204273389/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "24.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-025",
+      "url": "https://www.pinterest.com/pin/1050535050604503708/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "25.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-026",
+      "url": "https://www.pinterest.com/pin/612419249401532861/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "26.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-027",
+      "url": "https://www.pinterest.com/pin/217580225744691424/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Short moodboards",
+      "source_label": "27.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-028",
+      "url": "https://www.pinterest.com/pin/277956608249036715/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Category-specific moodboards",
+      "source_label": "28.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-029",
+      "url": "https://www.pinterest.com/pin/436497388906576090/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Category-specific moodboards",
+      "source_label": "29.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-030",
+      "url": "https://www.pinterest.com/pin/1013802566842615649/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Category-specific moodboards",
+      "source_label": "30.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-031",
+      "url": "https://www.pinterest.com/pin/873628027772925229/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Category-specific moodboards",
+      "source_label": "31.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-032",
+      "url": "https://www.pinterest.com/pin/1124562969489649757/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Category-specific moodboards",
+      "source_label": "32.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-033",
+      "url": "https://www.pinterest.com/pin/1128785094122755458/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "33.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-034",
+      "url": "https://www.pinterest.com/pin/41095415337203439/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "34.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-035",
+      "url": "https://www.pinterest.com/pin/947374471607257932/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "35.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-036",
+      "url": "https://www.pinterest.com/pin/1036390933022422408/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "36.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-037",
+      "url": "https://www.pinterest.com/pin/1128785094122755465/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "37.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-038",
+      "url": "https://www.pinterest.com/pin/508766089180396889/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "38.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-039",
+      "url": "https://www.pinterest.com/pin/1128785094122755466/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "39.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-040",
+      "url": "https://www.pinterest.com/pin/1043990757353920273/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "40.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-041",
+      "url": "https://www.pinterest.com/pin/353462270769485168/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "41.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-042",
+      "url": "https://www.pinterest.com/pin/1093319247036545494/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "42.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-043",
+      "url": "https://www.pinterest.com/pin/958211258233980423/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "43.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-044",
+      "url": "https://www.pinterest.com/pin/450219294021958135/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "44.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-045",
+      "url": "https://www.pinterest.com/pin/651122058603079223/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "45.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-046",
+      "url": "https://www.pinterest.com/pin/38491771787068256/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "46.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-047",
+      "url": "https://www.pinterest.com/pin/577797827227848149/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "47.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-048",
+      "url": "https://www.pinterest.com/pin/1105000458588064469/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Concept development and sketching",
+      "source_label": "48.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-049",
+      "url": "https://www.pinterest.com/pin/1043216701205798199/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Digital vectorization demonstrations",
+      "source_label": "49.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-050",
+      "url": "https://www.pinterest.com/pin/692428511503897572/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Digital vectorization demonstrations",
+      "source_label": "50.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-051",
+      "url": "https://www.pinterest.com/pin/764837949259221636/",
+      "section": "Part 1 — visual inspiration references (all supplied URL occurrences)",
+      "subsection": "Digital vectorization demonstrations",
+      "source_label": "51.",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-052",
+      "url": "https://www.youtube.com/watch?v=mxCY3SH346o&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=5&t=151s",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**01. LINE** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-053",
+      "url": "https://www.youtube.com/watch?v=ubImOqtVHF8&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=4&t=194s",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**02. SHAPES** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-054",
+      "url": "https://www.youtube.com/watch?v=fFXC5ufcUMU&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=5",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**03. TEXTURES** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-055",
+      "url": "https://www.youtube.com/watch?v=iYl4fp2aRt4&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=6",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**04. SPACE** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-056",
+      "url": "https://www.youtube.com/watch?v=tdzssWERCuI&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=8",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**05. VECTOR VS RASTER** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-057",
+      "url": "https://www.adobe.com/learn/photoshop/web/raster-vector",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "Further reading:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-058",
+      "url": "https://www.youtube.com/watch?v=CDQvZ3hkhJg&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=11",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**06. RHYTHM** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-059",
+      "url": "https://www.youtube.com/watch?v=oxr-5CIQm1c&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=13&t=1s",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**07. COLOR THEORY: PART 1** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-060",
+      "url": "https://www.youtube.com/watch?v=f04NlECtVe8&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=14",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**08. FOUR COLOR-SCHEME TOOLS** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-061",
+      "url": "https://www.youtube.com/watch?v=lnSND1KkeIU&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=15",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**09. COLOR INTERACTION** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-062",
+      "url": "https://www.youtube.com/watch?v=NesPyOBxot8&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=19",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**10. TYPOGRAPHY: PART 1** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-063",
+      "url": "https://www.youtube.com/watch?v=3KXCmKq8cgo&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=22",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part A — 11 graphic design study topics",
+      "source_label": "**11. HIERARCHY, LEADING & ALIGNMENT** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-064",
+      "url": "https://www.youtube.com/watch?v=mxCY3SH346o&list=PLW-zSkCnZ-gBA67ZtNUjIMfc_kwLo3MET&index=4&t=151s",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part B — transcript study and Line reference",
+      "source_label": "Line —  (supplied link/note)",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-065",
+      "url": "https://www.youtube.com/playlist?list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Playlist:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-066",
+      "url": "https://support.google.com/youtube/answer/15930243?hl=en",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Transcript-help source:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-067",
+      "url": "https://www.youtube.com/watch?v=NfkQeOSmIMY&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=2",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**01. What Is a Logo?** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-068",
+      "url": "https://www.youtube.com/watch?v=7-CggMlbPx0&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=3",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**02. Brand, Branding & Brand Identity** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-069",
+      "url": "https://www.youtube.com/watch?v=LFObJFogu0I&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=4",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**03. Seven Logo Types & Their Uses** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-070",
+      "url": "https://www.youtube.com/watch?v=KD66pGWcuMI&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=5",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**04. Questions to Ask Your Client** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-071",
+      "url": "https://www.youtube.com/watch?v=a3LOnuWUU4k&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=6",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**05. Metaphors in Logo Design** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-072",
+      "url": "https://www.youtube.com/watch?v=6SYdmc4TVcU&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=7",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**06. How to Mind Map** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-073",
+      "url": "https://www.youtube.com/watch?v=Plg_GMYLASo&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=8",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**07. Let's Make a Logo** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-074",
+      "url": "https://www.youtube.com/watch?v=Q_RZ6F4mPw0&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=9",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**08. Ten Qualities of a Good Logo** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-075",
+      "url": "https://www.youtube.com/watch?v=bA9JXtR-QJ4&list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&index=10",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "**09. Logo Design for Brand Identity** —",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-076",
+      "url": "https://www.youtube.com/watch?v=NfkQeOSmIMY",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 1 — What is Logo?:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-077",
+      "url": "https://www.youtube.com/watch?v=7-CggMlbPx0",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 2 — Brand, Branding & Brand Identity:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-078",
+      "url": "https://www.youtube.com/watch?v=LFObJFogu0I",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 3 — 7 types of Logos and their usage:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-079",
+      "url": "https://www.youtube.com/watch?v=KD66pGWcuMI",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 4 — Questions to Ask your Client:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-080",
+      "url": "https://www.youtube.com/watch?v=a3LOnuWUU4k",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 5 — What are Metaphors?:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-081",
+      "url": "https://www.youtube.com/watch?v=6SYdmc4TVcU",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 6 — How to Mind Map?:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-082",
+      "url": "https://www.youtube.com/watch?v=Plg_GMYLASo",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 7 — Let's Make Logo:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-083",
+      "url": "https://www.youtube.com/watch?v=Q_RZ6F4mPw0",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 8 — 10 Qualities of a Good Logo:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-084",
+      "url": "https://www.youtube.com/watch?v=bA9JXtR-QJ4",
+      "section": "Part 2 — Graphic Design and Logo Design master study",
+      "subsection": "Master Part C — GFXMentor logo design course",
+      "source_label": "Class 9 — Logo Design for Brand Identity:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-085",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-tynKOlVr9Rkh0kVYUtYdaFowQF4soa6x4vSNxSB8dfJ6xuf5vEqKaag1&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Artistic Expression: Logo Design from Start to Finish — Layers Magazine:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-086",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlS4IC50QnHd-215lTqHSqWBBzp3ni2huhCdv5rhN_JRpV6mdJ3wTqko4&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Logo Design: Creative Stages — Tubik Studio:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-087",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNc7yykaqM3tqCbmcUyII9oCrOQP3ufyGEZnqjeWoujmrhkBxkyBXt4BHl&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Rate my logo: I'm gonna use it for my personal branding as a ... — Reddit:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-088",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpuJuJnewENT_Zh3MtWomOqiAkqC4L_Q6XGNVKC6qU7j57gzPr-qMf6dw&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "The Do's and Don'ts of Using Logo Grids — VistaPrint US:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-089",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThozjGD_d2_WP7GbRp40jgJKcVDf69gQloMZMzw3huCZR_nWFoHZbHwZQ&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Intentional negative space creates instant recall — Digital Synopsis:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-090",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3IlO62gnZbFCQFuOuZjZ74KM50I6zwrvBNG_mrnSrfuX8kI9T-6LwIHQY&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Responsive lockups simplify as size decreases — Medium:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    },
+    {
+      "id": "SRC-091",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXsBrMhjJjrHFLwokBgB_893nEgJqI9253GDoIDhOE6rsWtvj-1SR6MEz1&s=10",
+      "section": "Part 3 — rule illustration sources (all supplied image URL occurrences)",
+      "subsection": null,
+      "source_label": "Optical overshoot balances shapes visually — himanshu kumar, Hashnode:",
+      "duplicate_of": null,
+      "redistribution": "reference_only_unverified",
+      "review_status": "not_rechecked_in_asset_organization"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "SS 01",
+      "filename": "image(20261222-085110).webp",
+      "subject": "Logo types overview",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(20261222-085110).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 02",
+      "filename": "image.webp",
+      "subject": "Kerning / spacing between letters",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image.webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 03",
+      "filename": "image(1).webp",
+      "subject": "Serif, sans serif, handwritten and decorative typography",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(1).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 04",
+      "filename": "image(2).webp",
+      "subject": "CIREX geometric custom lettering and variants",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(2).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 05",
+      "filename": "image(3).webp",
+      "subject": "Custom lettering and typography examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(3).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 06",
+      "filename": "image(4).webp",
+      "subject": "Typography and font exploration",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(4).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 07",
+      "filename": "image(5).webp",
+      "subject": "Digital vector construction, geometry and shape refinement",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(5).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 08",
+      "filename": "image(6).webp",
+      "subject": "Digital design and vectorization examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(6).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 09",
+      "filename": "image(7).webp",
+      "subject": "Wordmark examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(7).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 10",
+      "filename": "image(8).webp",
+      "subject": "Lettermark examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(8).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 11",
+      "filename": "image(9).webp",
+      "subject": "Pictorial mark examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(9).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 12",
+      "filename": "image(10).webp",
+      "subject": "Abstract mark examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(10).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 13",
+      "filename": "image(20261222-095418).webp",
+      "subject": "Mascot examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(20261222-095418).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 14",
+      "filename": "image(20261222-095509).webp",
+      "subject": "Combination mark examples",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(20261222-095509).webp",
+      "redistribution": "private_original_only"
+    },
+    {
+      "id": "SS 15",
+      "filename": "image(20261222-095634).webp",
+      "subject": "Emblem examples (original notes cite SS 15 after design styles)",
+      "archive": "Logo-Designer-Research-Part-01.zip",
+      "path": "screenshots/image(20261222-095634).webp",
+      "redistribution": "private_original_only"
+    }
+  ],
+  "transcripts": [
+    {
+      "source": "01 / Pasted text.txt",
+      "topic": "Wellness project, brief, brainstorming, sketches",
+      "reference": "concept-development.md; client-brief.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Pasted text (2).txt",
+      "topic": "Cosmetic real-client process, research to mockups",
+      "reference": "concept-development.md; moodboard.md; production.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Pasted text (3).txt",
+      "topic": "Wordmark, type selection and custom lettering",
+      "reference": "typography.md; concept-development.md; production.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Pasted text (4).txt",
+      "topic": "Indian Farmer real-client process, digital/bilingual uses",
+      "reference": "client-brief.md; concept-development.md; client-communication.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Pasted text (5).txt",
+      "topic": "Skin Bay redesign, research, lettering and refinements",
+      "reference": "research-and-inspiration.md; concept-development.md; feedback-and-revisions.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Will-Patterson-Transcript.txt",
+      "topic": "Brief-to-sketch exploration",
+      "reference": "concept-development.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "01 / Good-vs-Bad-Logo-Transcript.txt",
+      "topic": "Why Or How / Ludas Fawks Pictures, quality distinctions",
+      "reference": "logo-design-rules.md; client-brief.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text(1).txt",
+      "topic": "Five typography tips, layout hierarchy and grid",
+      "reference": "typography.md; graphic-design-principles.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (2)(1).txt",
+      "topic": "Typography size, weight, alignment, grouping, gaps, custom shapes",
+      "reference": "typography.md; graphic-design-principles.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (3)(1).txt",
+      "topic": "Adrian Samosa web typography rules",
+      "reference": "typography.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (4)(1).txt",
+      "topic": "Exact duplicate of preceding transcript; occurrence preserved",
+      "reference": "typography.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Satori-Graphics-Golden-Typography-Rules.txt",
+      "topic": "Typography sizing, leading, line lengths, print",
+      "reference": "typography.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Web-D-School-Typography-and-Layout.txt",
+      "topic": "Type voice, families, hierarchy, grids, readability and multilingual balance",
+      "reference": "typography.md; graphic-design-principles.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (5)(1).txt",
+      "topic": "Structured color selection: constraints, hue, palette, roles, review",
+      "reference": "color-theory.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (6).txt",
+      "topic": "Colors from brand, product, personality",
+      "reference": "color-theory.md",
+      "redistribution": "private_original_only"
+    },
+    {
+      "source": "03 / Pasted text (7).txt",
+      "topic": "Color theory, harmony, psychology, contrast",
+      "reference": "color-theory.md",
+      "redistribution": "private_original_only"
+    }
+  ]
+}

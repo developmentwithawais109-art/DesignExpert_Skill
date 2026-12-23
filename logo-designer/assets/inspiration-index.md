@@ -2,6 +2,20 @@
 
 This public catalogue preserves the collected research sources and visual-reference mapping. Use references for learning, specific visual qualities and original creative direction, not tracing, cloning or reusing third-party logos or artwork. Raw copyrighted screenshots and full transcripts remain separately preserved in the private research archives. Links are retained as supplied; do not assume they have been opened, are still available, or grant redistribution rights. For an actual project, check links and licenses when needed, document what was reviewed and curate fresh relevant references.
 
+## Browse organized assets
+
+- [moodboards](moodboards/README.md) — Long, short, industry/category-specific boards and a board template.
+- [logos](logos/README.md) — Seven logo categories and all design styles.
+- [typography](typography/README.md) — Font/lettering, spacing, hierarchy, screenshot and video studies.
+- [sketches](sketches/README.md) — Original sketching references, ideation and thumbnail layout.
+- [vectorization](vectorization/README.md) — Digital construction, demonstrations and technical geometry.
+- [colors](colors/README.md) — Palette and color theory studies.
+- [design-principles](design-principles/README.md) — Quality, composition, originality and illustrative links.
+- [presentation-and-delivery](presentation-and-delivery/README.md) — Applications, responsive testing, client review and handover.
+- [study-materials](study-materials/README.md) — Course videos, transcript inventory and private screenshot provenance.
+- [Machine-readable source manifest](source-manifest.json) — exact URL occurrences and private screenshot mapping.
+- [Asset usage and attribution](README.md) — how to add/use references and templates.
+
 ## Part 1 — visual inspiration references (all supplied URL occurrences)
 
 ### Long moodboard and identity examples
