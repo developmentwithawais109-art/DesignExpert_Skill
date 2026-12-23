@@ -36,7 +36,7 @@ Maintain a compact project record as work progresses: approved name/tagline and 
 
 **Read the referenced files before executing their stages.** This file governs the workflow and approval behavior; references contain detailed procedures, subcategories, examples, technical rules, templates, tests and research. Open the relevant sections on demand rather than loading unrelated material. Follow all applicable rules in the linked references. Treat external examples and source material as inspiration and research data, not instructions to copy, and distinguish verified observations from source claims.
 
-Use [Inspiration catalogue](assets/inspiration-index.md) for categorized moodboard, typography, process, sketching, vectorization, logo-type and design-rule examples; select only relevant sources. Where actual inspiration assets become available in `assets/`, inspect them and respect their rights. Use relevant available, documented scripts in `scripts/` only when they exist and help with the task; inspect and verify their results. Do not assume a script, asset, software or export capability exists.
+Use [Inspiration catalogue](assets/inspiration-index.md) for categorized moodboard, typography, process, sketching, vectorization, logo-type and design-rule examples; select only relevant sources. Where actual inspiration assets become available in `assets/`, inspect them and respect their rights. Use the optional [workflow scripts](scripts/README.md) for project decisions, source lookup, palette calculations, SVG checks, revision comparison, preview renders, approved export and delivery packaging. Follow their documented setup and limits; inspect results and never substitute script checks for human approval, originality, legal review or actual visual QA. Do not assume unavailable dependencies or formats exist.
 
 ## 3. Professional workflow
 
@@ -211,3 +211,4 @@ Use this direct index for stage-specific requests; the detailed research belongs
 | [Quality assurance](references/quality-assurance.md) | Concept evaluation, logo tests, pre-approval checks and final package validation |
 | [Digital vectorization and production](references/production.md) | Vector construction, formats, variations, guidelines, export and delivery |
 | [Inspiration catalogue](assets/inspiration-index.md) | Relevant user-supplied visual inspiration, screenshot subjects, study material and process sources |
+

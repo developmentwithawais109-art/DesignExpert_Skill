@@ -1,0 +1,3 @@
+# Required only for rendering, export and package verification. Offline workflow utilities need Python 3.11+ only.
+Pillow>=10.0
+PyMuPDF>=1.24
