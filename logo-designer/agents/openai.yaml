@@ -1,4 +1,4 @@
 interface:
   display_name: "Logo Designer"
-  short_description: "Professional logo design skill (draft)"
-  default_prompt: "Help me design a professional logo for my business."
+  short_description: "Original logo design with a client-approved workflow"
+  default_prompt: "Use $logo-designer to design an original professional logo for my business, asking for my input and approval from the brief and moodboard through final delivery."
